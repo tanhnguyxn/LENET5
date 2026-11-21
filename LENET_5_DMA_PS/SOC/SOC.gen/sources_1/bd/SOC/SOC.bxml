@@ -2,10 +2,10 @@
 <Root MajorVersion="0" MinorVersion="40">
   <CompositeFile CompositeFileTopName="SOC" CanBeSetAsTop="true" CanDisplayChildGraph="true">
     <Description>Composite Fileset</Description>
-    <Generation Name="SYNTHESIS" State="GENERATED" Timestamp="1795163510"/>
-    <Generation Name="IMPLEMENTATION" State="GENERATED" Timestamp="1795163510"/>
-    <Generation Name="SIMULATION" State="GENERATED" Timestamp="1795163510"/>
-    <Generation Name="HW_HANDOFF" State="GENERATED" Timestamp="1795163510"/>
+    <Generation Name="SYNTHESIS" State="GENERATED" Timestamp="1795270934"/>
+    <Generation Name="IMPLEMENTATION" State="GENERATED" Timestamp="1795270934"/>
+    <Generation Name="SIMULATION" State="GENERATED" Timestamp="1795270934"/>
+    <Generation Name="HW_HANDOFF" State="GENERATED" Timestamp="1795270934"/>
     <FileCollection Name="SOURCES" Type="SOURCES">
       <File Name="synth\SOC.v" Type="Verilog">
         <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>

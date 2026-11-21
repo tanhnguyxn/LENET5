@@ -24,7 +24,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.runs/synth_1'
+HD_PWD='C:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

@@ -39,7 +39,7 @@ module FC_Controller #(
     //-------------------------------------//
     //     Local Parameter Declarations    //
     //-------------------------------------//
-    localparam [2:0] IDLE=0, LOAD_DATA=1, LOAD=2, SEND=3, DOT_WAIT=4, WRITE=5;
+    localparam [2:0] IDLE=0, LOAD_DATA=1, LOAD=2, SEND=3, DOT_WAIT=4, WRITE=5, NEXT_READY=6;
 
     //-------------------------------------//
     //        Register Declarations        //
@@ -48,6 +48,9 @@ module FC_Controller #(
     reg [1:0] bank_r;
     reg [15:0] inputs_r, outputs_r, group_r, chunk_r;
     reg relu_enable_r;
+    reg [15:0] load_chunk_r;
+    wire has_next_w;
+    assign has_next_w = inputs_r - chunk_r > 16'd25;
     wire [100*DATA_WIDTH-1:0] weights_w;
     wire [25*DATA_WIDTH-1:0] inputs_vector_w;
     wire [4*DATA_WIDTH-1:0] biases_w;
@@ -201,11 +204,13 @@ module FC_Controller #(
                 DOT_WAIT: if (pea_valid_i) begin
                     bank_r <= 0;
 
-                    if (chunk_r+16'd25 >= inputs_r) state_r <= WRITE;
-                    else begin
-                        chunk_r <= chunk_r+16'd25;
-                        state_r <= LOAD_DATA;
-                    end
+                    if (has_next_w) state_r <= NEXT_READY;
+                    else state_r <= WRITE;
+                end
+                // The result has been accumulated. Wait for the staged operands.
+                NEXT_READY: if (loader_done_w) begin
+                    chunk_r <= load_chunk_r;
+                    state_r <= LOAD;
                 end
                 // Write one active output bank after bias and postprocessing.
                 WRITE: if (bank_r == 3) begin
@@ -235,18 +240,32 @@ module FC_Controller #(
     reg loader_started_r;
     wire loader_done_w;
     wire [4:0] active_taps_w;
-    assign active_taps_w = inputs_r-chunk_r>=25 ? 5'd25 : inputs_r-chunk_r;
+    wire loader_start_w;
+    // LOAD latches current weights. SEND samples the current input vector
+    // before any read response for the next chunk can overwrite it.
+    assign loader_start_w = (state_r==LOAD_DATA && !loader_started_r) ||
+                            (state_r==SEND && has_next_w);
+
+    // The loader consumes live address/tap inputs throughout a transfer.
+    // Keep its cursor separate from the chunk whose dot product is in flight.
+    always @(posedge clk_i or negedge rst_n_i) begin
+        if (!rst_n_i) load_chunk_r <= 0;
+        else if (state_r==IDLE || state_r==WRITE) load_chunk_r <= 0;
+        else if (state_r==LOAD && has_next_w)
+            load_chunk_r <= chunk_r + 16'd25;
+    end
+    assign active_taps_w = inputs_r-load_chunk_r>=25 ? 5'd25 : inputs_r-load_chunk_r;
     Parallel_Data_Loader #(.DATA_WIDTH(DATA_WIDTH)) u_loader (
         .clk_i(clk_i),
         .rst_n_i(rst_n_i),
-        .start_i(state_r==LOAD_DATA && !loader_started_r),
+        .start_i(loader_start_w),
         .input_enable_i(1'b1),
-        .bias_enable_i(chunk_r==0),
+        .bias_enable_i(load_chunk_r==0),
         .group_i(group_r),
         .outputs_i(outputs_r),
-        .weight_mem_base_i(group_r*inputs_r+chunk_r),
+        .weight_mem_base_i(group_r*inputs_r+load_chunk_r),
         .weight_mem_stride_i(inputs_r),
-        .input_base_i(chunk_r),
+        .input_base_i(load_chunk_r),
         .taps_i(active_taps_w),
         .input_rd_en_o(rd_en_o),
         .input_rd_addr_o(rd_addr_o),

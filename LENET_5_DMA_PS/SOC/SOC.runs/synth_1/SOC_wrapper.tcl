@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "C:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.runs/synth_1/SOC_wrapper.tcl"
+  variable script "C:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.runs/synth_1/SOC_wrapper.tcl"
   variable category "vivado_synth"
 }
 
@@ -77,53 +77,53 @@ set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
 set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
-set_property webtalk.parent_dir C:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.cache/wt [current_project]
-set_property parent.project_path C:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.xpr [current_project]
+set_property webtalk.parent_dir C:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.cache/wt [current_project]
+set_property parent.project_path C:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.xpr [current_project]
 set_property XPM_LIBRARIES {XPM_CDC XPM_FIFO XPM_MEMORY} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
 set_property board_part xilinx.com:kr260_som:part0:1.1 [current_project]
-set_property ip_repo_paths c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/ip_repo [current_project]
+set_property ip_repo_paths c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/ip_repo [current_project]
 update_ip_catalog
-set_property ip_output_repo c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.cache/ip [current_project]
+set_property ip_output_repo c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
-read_verilog -library xil_defaultlib C:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/hdl/SOC_wrapper.v
-add_files C:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.srcs/sources_1/bd/SOC/SOC.bd
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_zynq_ultra_ps_e_0_0/SOC_zynq_ultra_ps_e_0_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_zynq_ultra_ps_e_0_0/SOC_zynq_ultra_ps_e_0_0.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/Simulation/Simulation.srcs/sources_1/ip/ila_0/ila_v6_2/constraints/ila.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/Simulation/Simulation.srcs/sources_1/ip/ila_0/ila_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_1/bd_683f_psr_aclk_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_1/bd_683f_psr_aclk_0.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_2/bd_683f_arsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_3/bd_683f_rsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_4/bd_683f_awsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_5/bd_683f_wsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_6/bd_683f_bsw_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_10/bd_683f_s00a2s_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_11/bd_683f_sarn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_12/bd_683f_srn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_13/bd_683f_sawn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_14/bd_683f_swn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_15/bd_683f_sbn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_19/bd_683f_s01a2s_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_20/bd_683f_sarn_1_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_21/bd_683f_srn_1_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_22/bd_683f_sawn_1_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_23/bd_683f_swn_1_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_24/bd_683f_sbn_1_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_25/bd_683f_m00s2a_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_26/bd_683f_m00arn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_27/bd_683f_m00rn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_28/bd_683f_m00awn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_29/bd_683f_m00wn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_30/bd_683f_m00bn_0_ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/ooc.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_rst_ps8_0_99M_0/SOC_rst_ps8_0_99M_0_board.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_rst_ps8_0_99M_0/SOC_rst_ps8_0_99M_0.xdc]
-set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.gen/sources_1/bd/SOC/SOC_ooc.xdc]
+read_verilog -library xil_defaultlib C:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/hdl/SOC_wrapper.v
+add_files C:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.srcs/sources_1/bd/SOC/SOC.bd
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_zynq_ultra_ps_e_0_0/SOC_zynq_ultra_ps_e_0_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_zynq_ultra_ps_e_0_0/SOC_zynq_ultra_ps_e_0_0.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/Simulation/Simulation.srcs/sources_1/ip/ila_0/ila_v6_2/constraints/ila.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/Simulation/Simulation.srcs/sources_1/ip/ila_0/ila_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_1/bd_683f_psr_aclk_0_board.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_1/bd_683f_psr_aclk_0.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_2/bd_683f_arsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_3/bd_683f_rsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_4/bd_683f_awsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_5/bd_683f_wsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_6/bd_683f_bsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_10/bd_683f_s00a2s_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_11/bd_683f_sarn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_12/bd_683f_srn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_13/bd_683f_sawn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_14/bd_683f_swn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_15/bd_683f_sbn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_19/bd_683f_s01a2s_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_20/bd_683f_sarn_1_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_21/bd_683f_srn_1_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_22/bd_683f_sawn_1_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_23/bd_683f_swn_1_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_24/bd_683f_sbn_1_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_25/bd_683f_m00s2a_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_26/bd_683f_m00arn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_27/bd_683f_m00rn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_28/bd_683f_m00awn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_29/bd_683f_m00wn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/bd_0/ip/ip_30/bd_683f_m00bn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_axi_smc_0/ooc.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_rst_ps8_0_99M_0/SOC_rst_ps8_0_99M_0_board.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/ip/SOC_rst_ps8_0_99M_0/SOC_rst_ps8_0_99M_0.xdc]
+set_property used_in_implementation false [get_files -all c:/SOC/SOC_UIT/LENET5/LENET_5_DMA_PS/SOC/SOC.gen/sources_1/bd/SOC/SOC_ooc.xdc]
 
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -137,8 +137,6 @@ foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
 read_xdc dont_touch.xdc
 set_property used_in_implementation false [get_files dont_touch.xdc]
 set_param ips.enableIPCacheLiteLoad 1
-
-read_checkpoint -auto_incremental -incremental C:/SOC/SOC_UIT/LENET5/LENET_5_DMA/SOC/SOC.srcs/utils_1/imports/synth_1/SOC_wrapper.dcp
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }

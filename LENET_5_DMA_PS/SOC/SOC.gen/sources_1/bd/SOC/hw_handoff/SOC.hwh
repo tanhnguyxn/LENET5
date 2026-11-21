@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
-<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Fri Nov 20 15:31:50 2026" VIVADOVERSION="2022.2">
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Sat Nov 21 21:22:14 2026" VIVADOVERSION="2022.2">
 
   <SYSTEMINFO ARCH="zynquplus" BOARD="xilinx.com:kr260_som:part0:1.1" DEVICE="xck26" NAME="SOC" PACKAGE="sfvc784" SPEEDGRADE="-2LV"/>
 
@@ -8,7 +8,7 @@
   <EXTERNALINTERFACES/>
 
   <MODULES>
-    <MODULE COREREVISION="12" FULLNAME="/LENET5_DMA_IP_0" HWVERSION="1.0" INSTANCE="LENET5_DMA_IP_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="LENET5_DMA_IP" VLNV="xilinx.com:user:LENET5_DMA_IP:1.0">
+    <MODULE COREREVISION="15" FULLNAME="/LENET5_DMA_IP_0" HWVERSION="1.0" INSTANCE="LENET5_DMA_IP_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="LENET5_DMA_IP" VLNV="xilinx.com:user:LENET5_DMA_IP:1.0">
       <DOCUMENTS/>
       <ADDRESSBLOCKS>
         <ADDRESSBLOCK ACCESS="" INTERFACE="S00_AXI" NAME="S00_AXI_mem" RANGE="4096" USAGE="memory"/>
@@ -514,6 +514,181 @@
             <CONNECTION INSTANCE="zynq_ultra_ps_e_0" PORT="maxigp0_rready"/>
           </CONNECTIONS>
         </PORT>
+        <PORT DIR="O" LEFT="22" NAME="M00_AXI_awaddr" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awaddr">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awaddr"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="7" NAME="M00_AXI_awlen" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awlen">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awlen"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="2" NAME="M00_AXI_awsize" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awsize">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awsize"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="1" NAME="M00_AXI_awburst" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awburst">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awburst"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="M00_AXI_awlock" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awlock">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awlock"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="M00_AXI_awcache" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awcache">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awcache"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="2" NAME="M00_AXI_awprot" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awprot">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awprot"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="M00_AXI_awqos" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awqos">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awqos"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="15" NAME="M00_AXI_awuser" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awuser">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awuser"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="M00_AXI_awvalid" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="M00_AXI_awready" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="127" NAME="M00_AXI_wdata" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_wdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_wdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="15" NAME="M00_AXI_wstrb" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_wstrb">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_wstrb"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="M00_AXI_wlast" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_wlast">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_wlast"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="M00_AXI_wvalid" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_wvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_wvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="M00_AXI_wready" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_wready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_wready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="M00_AXI_bresp" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_bresp">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_bresp"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="M00_AXI_bvalid" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_bvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_bvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="M00_AXI_bready" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_bready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_bready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="22" NAME="M00_AXI_araddr" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_araddr">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_araddr"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="7" NAME="M00_AXI_arlen" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arlen">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arlen"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="2" NAME="M00_AXI_arsize" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arsize">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arsize"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="1" NAME="M00_AXI_arburst" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arburst">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arburst"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="M00_AXI_arlock" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arlock">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arlock"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="M00_AXI_arcache" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arcache">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arcache"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="2" NAME="M00_AXI_arprot" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arprot">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arprot"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="3" NAME="M00_AXI_arqos" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arqos">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arqos"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="15" NAME="M00_AXI_aruser" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_aruser">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_aruser"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="M00_AXI_arvalid" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="M00_AXI_arready" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="127" NAME="M00_AXI_rdata" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_rdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_rdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="M00_AXI_rresp" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_rresp">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_rresp"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="M00_AXI_rlast" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_rlast">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_rlast"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="M00_AXI_rvalid" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_rvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_rvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="M00_AXI_rready" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_rready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_rready"/>
+          </CONNECTIONS>
+        </PORT>
         <PORT DIR="I" LEFT="15" NAME="S01_AXI_awid" RIGHT="0" SIGIS="undef" SIGNAME="axi_smc_S01_AXI_awid">
           <CONNECTIONS>
             <CONNECTION INSTANCE="zynq_ultra_ps_e_0" PORT="maxigp1_awid"/>
@@ -707,181 +882,6 @@
         <PORT DIR="I" NAME="S01_AXI_rready" SIGIS="undef" SIGNAME="axi_smc_S01_AXI_rready">
           <CONNECTIONS>
             <CONNECTION INSTANCE="zynq_ultra_ps_e_0" PORT="maxigp1_rready"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="22" NAME="M00_AXI_awaddr" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awaddr">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awaddr"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="7" NAME="M00_AXI_awlen" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awlen">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awlen"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="2" NAME="M00_AXI_awsize" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awsize">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awsize"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="1" NAME="M00_AXI_awburst" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awburst">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awburst"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="0" NAME="M00_AXI_awlock" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awlock">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awlock"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="3" NAME="M00_AXI_awcache" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awcache">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awcache"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="2" NAME="M00_AXI_awprot" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awprot">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awprot"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="3" NAME="M00_AXI_awqos" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awqos">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awqos"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="15" NAME="M00_AXI_awuser" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awuser">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awuser"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" NAME="M00_AXI_awvalid" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awvalid">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awvalid"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" NAME="M00_AXI_awready" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_awready">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_awready"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="127" NAME="M00_AXI_wdata" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_wdata">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_wdata"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="15" NAME="M00_AXI_wstrb" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_wstrb">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_wstrb"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" NAME="M00_AXI_wlast" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_wlast">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_wlast"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" NAME="M00_AXI_wvalid" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_wvalid">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_wvalid"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" NAME="M00_AXI_wready" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_wready">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_wready"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" LEFT="1" NAME="M00_AXI_bresp" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_bresp">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_bresp"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" NAME="M00_AXI_bvalid" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_bvalid">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_bvalid"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" NAME="M00_AXI_bready" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_bready">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_bready"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="22" NAME="M00_AXI_araddr" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_araddr">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_araddr"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="7" NAME="M00_AXI_arlen" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arlen">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arlen"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="2" NAME="M00_AXI_arsize" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arsize">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arsize"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="1" NAME="M00_AXI_arburst" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arburst">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arburst"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="0" NAME="M00_AXI_arlock" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arlock">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arlock"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="3" NAME="M00_AXI_arcache" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arcache">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arcache"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="2" NAME="M00_AXI_arprot" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arprot">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arprot"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="3" NAME="M00_AXI_arqos" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arqos">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arqos"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="15" NAME="M00_AXI_aruser" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_aruser">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_aruser"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" NAME="M00_AXI_arvalid" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arvalid">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arvalid"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" NAME="M00_AXI_arready" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_arready">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_arready"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" LEFT="127" NAME="M00_AXI_rdata" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_rdata">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_rdata"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" LEFT="1" NAME="M00_AXI_rresp" RIGHT="0" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_rresp">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_rresp"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" NAME="M00_AXI_rlast" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_rlast">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_rlast"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" NAME="M00_AXI_rvalid" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_rvalid">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_rvalid"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" NAME="M00_AXI_rready" SIGIS="undef" SIGNAME="LENET5_DMA_IP_0_s00_axi_rready">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="LENET5_DMA_IP_0" PORT="s00_axi_rready"/>
           </CONNECTIONS>
         </PORT>
       </PORTS>

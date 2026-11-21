@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -----------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
-| Date         : Fri Nov 20 15:51:35 2026
+| Date         : Sat Nov 21 21:41:19 2026
 | Host         : LAPTOP-RKRVUI82 running 64-bit major release  (build 9200)
 | Command      : report_utilization -file SOC_wrapper_utilization_synth.rpt -pb SOC_wrapper_utilization_synth.pb
 | Design       : SOC_wrapper
@@ -32,15 +32,15 @@ Table of Contents
 +----------------------------+-------+-------+------------+-----------+-------+
 |          Site Type         |  Used | Fixed | Prohibited | Available | Util% |
 +----------------------------+-------+-------+------------+-----------+-------+
-| CLB LUTs*                  | 21017 |     0 |          0 |    117120 | 17.94 |
-|   LUT as Logic             | 17235 |     0 |          0 |    117120 | 14.72 |
-|   LUT as Memory            |  3782 |     0 |          0 |     57600 |  6.57 |
-|     LUT as Distributed RAM |  2436 |     0 |            |           |       |
+| CLB LUTs*                  | 21146 |     0 |          0 |    117120 | 18.05 |
+|   LUT as Logic             | 17340 |     0 |          0 |    117120 | 14.81 |
+|   LUT as Memory            |  3806 |     0 |          0 |     57600 |  6.61 |
+|     LUT as Distributed RAM |  2460 |     0 |            |           |       |
 |     LUT as Shift Register  |  1346 |     0 |            |           |       |
-| CLB Registers              | 22538 |     0 |          0 |    234240 |  9.62 |
-|   Register as Flip Flop    | 22538 |     0 |          0 |    234240 |  9.62 |
+| CLB Registers              | 22799 |     0 |          0 |    234240 |  9.73 |
+|   Register as Flip Flop    | 22799 |     0 |          0 |    234240 |  9.73 |
 |   Register as Latch        |     0 |     0 |          0 |    234240 |  0.00 |
-| CARRY8                     |   644 |     0 |          0 |     14640 |  4.40 |
+| CARRY8                     |   651 |     0 |          0 |     14640 |  4.45 |
 | F7 Muxes                   |   179 |     0 |          0 |     58560 |  0.31 |
 | F8 Muxes                   |     1 |     0 |          0 |     29280 | <0.01 |
 | F9 Muxes                   |     0 |     0 |          0 |     14640 |  0.00 |
@@ -62,9 +62,9 @@ Warning! LUT value is adjusted to account for LUT combining.
 | 0     |            _ |       Reset |            - |
 | 0     |          Yes |           - |            - |
 | 3     |          Yes |           - |          Set |
-| 10852 |          Yes |           - |        Reset |
+| 10869 |          Yes |           - |        Reset |
 | 261   |          Yes |         Set |            - |
-| 11422 |          Yes |       Reset |            - |
+| 11666 |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -162,19 +162,19 @@ Warning! LUT value is adjusted to account for LUT combining.
 +----------+-------+---------------------+
 | Ref Name |  Used | Functional Category |
 +----------+-------+---------------------+
-| FDRE     | 11422 |            Register |
-| FDCE     | 10852 |            Register |
-| LUT2     |  6754 |                 CLB |
-| LUT3     |  5407 |                 CLB |
-| LUT5     |  4693 |                 CLB |
+| FDRE     | 11666 |            Register |
+| FDCE     | 10869 |            Register |
+| LUT2     |  6801 |                 CLB |
+| LUT3     |  5502 |                 CLB |
+| LUT5     |  4700 |                 CLB |
 | LUT4     |  3552 |                 CLB |
-| LUT6     |  3175 |                 CLB |
-| RAMD32   |  2882 |                 CLB |
+| LUT6     |  3197 |                 CLB |
+| RAMD32   |  2924 |                 CLB |
 | SRLC32E  |   772 |                 CLB |
 | SRL16E   |   768 |                 CLB |
-| CARRY8   |   644 |                 CLB |
-| LUT1     |   621 |                 CLB |
-| RAMS32   |   322 |                 CLB |
+| CARRY8   |   651 |                 CLB |
+| LUT1     |   612 |                 CLB |
+| RAMS32   |   328 |                 CLB |
 | FDSE     |   261 |            Register |
 | MUXF7    |   179 |                 CLB |
 | DSP48E2  |   113 |          Arithmetic |

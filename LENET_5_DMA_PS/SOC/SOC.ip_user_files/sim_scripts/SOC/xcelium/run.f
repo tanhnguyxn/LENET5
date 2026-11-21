@@ -36,7 +36,7 @@
   "../../../../SOC.gen/sources_1/bd/SOC/RTL/Conv_Bank_5x5.v" \
   "../../../../SOC.gen/sources_1/bd/SOC/RTL/Conv_Controller.v" \
   "../../../../SOC.gen/sources_1/bd/SOC/RTL/FC_Controller.v" \
-  "../../../../SOC.gen/sources_1/bd/SOC/ipshared/978a/hdl/LENET5_DMA_IP_v1_0_S00_AXI.v" \
+  "../../../../SOC.gen/sources_1/bd/SOC/ipshared/ca52/hdl/LENET5_DMA_IP_v1_0_S00_AXI.v" \
   "../../../../SOC.gen/sources_1/bd/SOC/RTL/Lenet5_Core.v" \
   "../../../../SOC.gen/sources_1/bd/SOC/RTL/Lenet5_Engine.v" \
   "../../../../SOC.gen/sources_1/bd/SOC/RTL/Line_Buffer_5x5.v" \
@@ -52,7 +52,7 @@
   "../../../../SOC.gen/sources_1/bd/SOC/RTL/ReLU_Q16.v" \
   "../../../../SOC.gen/sources_1/bd/SOC/RTL/Sync_RAM_1R1W.v" \
   "../../../../SOC.gen/sources_1/bd/SOC/RTL/Weight_Memory.v" \
-  "../../../../SOC.gen/sources_1/bd/SOC/ipshared/978a/hdl/LENET5_DMA_IP_v1_0.v" \
+  "../../../../SOC.gen/sources_1/bd/SOC/ipshared/ca52/hdl/LENET5_DMA_IP_v1_0.v" \
   "../../../../SOC.gen/sources_1/bd/SOC/ip/SOC_LENET5_DMA_IP_0_0/sim/SOC_LENET5_DMA_IP_0_0.v" \
 -endlib
 -makelib xcelium_lib/xlconstant_v1_1_7 \

@@ -206,7 +206,7 @@
 	//ADDR_LSB = 2 for 32 bits (n downto 2) 
 	//ADDR_LSB = 3 for 42 bits (n downto 3)
 
-	localparam integer ADDR_LSB = (C_S_AXI_DATA_WIDTH/32)+ 1;
+	localparam integer ADDR_LSB = 4;
 	localparam integer OPT_MEM_ADDR_BITS = 3;
 	localparam integer USER_NUM_MEM = 1;
 	//----------------------------------------------
@@ -645,7 +645,7 @@
         .host_wr_data_i(w_data_i), 
 		.host_wr_strb_i(w_strb_i),
         .host_rd_valid_i(r_addr_valid_i),
-        .host_rd_addr_i(r_addr_valid_i), 
+        .host_rd_addr_i(r_addr_i), 
 		.host_rd_data_o(r_data_o)
 
     );

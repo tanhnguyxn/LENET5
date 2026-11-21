@@ -48,7 +48,7 @@
 
 
 // IP VLNV: xilinx.com:user:LENET5_DMA_IP:1.0
-// IP Revision: 12
+// IP Revision: 15
 
 `timescale 1ns/1ps
 
