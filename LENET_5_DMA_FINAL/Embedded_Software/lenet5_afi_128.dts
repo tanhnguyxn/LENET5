@@ -1,0 +1,14 @@
+/dts-v1/;
+/plugin/;
+
+/ {
+    fragment@0 {
+        target-path = "/";
+        __overlay__ {
+            lenet5-afi {
+                compatible = "xlnx,afi-fpga";
+                config-afi = <14 0xA00>;
+            };
+        };
+    };
+};

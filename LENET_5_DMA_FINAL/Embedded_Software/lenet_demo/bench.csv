@@ -1,0 +1,5 @@
+mode,case,run,bytes,transfer_us,total_us,cycles,pass
+pio,full,0,90420,965.09,1681.437,71292,1
+pio,image,0,1568,17.43,733.667,71292,1
+zdma,full,0,90420,258.682,974.929,71292,1
+zdma,image,0,1568,6.79,723.027,71292,1

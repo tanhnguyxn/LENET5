@@ -1,0 +1,47 @@
+<!doctype html><html lang="vi"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LeNet-5 · KR260</title>
+<style>
+body{background:#eef2eb;color:#193b33;font:17px system-ui;max-width:760px;margin:4vh auto;padding:20px}
+canvas{background:black;border-radius:10px;touch-action:none}#pad{width:min(75vw,340px);height:auto}
+#mini{width:100px;image-rendering:pixelated}button{padding:10px;margin:6px;cursor:pointer}
+pre{white-space:pre-wrap}strong{font-size:52px}
+</style>
+<small>KR260 / RTL LeNet-5</small><h1>Vẽ một chữ số</h1>
+<canvas id="pad" width="280" height="280"></canvas>
+<canvas id="mini" width="28" height="28"></canvas>
+<p><button id="clr">Xóa</button><button id="go">Nhận diện</button>
+<button id="sample">Chạy mẫu chuẩn số 7</button></p>
+<strong id="digit">—</strong><pre id="info">Sẵn sàng.</pre>
+<script>
+const el=id=>document.getElementById(id);
+const p=el('pad'),m=el('mini'),c=p.getContext('2d'),s=m.getContext('2d');
+let down=false,ink=false;
+function preview(){s.drawImage(p,0,0,28,28)}
+function clearPad(){c.fillStyle='black';c.fillRect(0,0,280,280);ink=false;preview();
+ el('digit').textContent='—';el('info').textContent='Vẽ số lớn ở giữa bảng.'}
+function xy(e){let b=p.getBoundingClientRect();return [(e.clientX-b.left)*280/b.width,(e.clientY-b.top)*280/b.height]}
+p.onpointerdown=e=>{p.setPointerCapture(e.pointerId);down=ink=true;let [x,y]=xy(e);
+ c.fillStyle=c.strokeStyle='white';c.lineWidth=19;c.lineCap=c.lineJoin='round';
+ c.beginPath();c.arc(x,y,9.5,0,2*Math.PI);c.fill();c.beginPath();c.moveTo(x,y);preview()};
+p.onpointermove=e=>{if(down){c.lineTo(...xy(e));c.stroke();preview()}};
+p.onpointerup=p.onpointercancel=()=>down=false;
+el('clr').onclick=clearPad;clearPad();
+async function run(sample){
+ if(!sample&&!ink)return;
+ let btn=[...document.querySelectorAll('button')];btn.forEach(b=>b.disabled=true);
+ let px=s.getImageData(0,0,28,28).data, data=Uint8Array.from({length:784},(_,i)=>px[4*i]);
+ let t=performance.now();el('digit').textContent='…';
+ try{
+  let r=await fetch(sample?'/sample':'/predict',{method:'POST',headers:{'Content-Type':'application/octet-stream'},
+   body:sample?new Uint8Array(0):data});
+  if(!r.ok)throw Error('HTTP '+r.status+' — xem terminal board');
+  let d=await r.json();el('digit').textContent=d.digit;
+  el('info').textContent=[d.mode+' → RTL', 'Score: '+d.score,'Logits: '+d.logits.join(' '),
+   'Truyền: '+d.transfer_us+' µs','Core: '+d.cycles+' cycles',
+   'Board: '+d.total_us+' µs','Gửi → nhận: '+(performance.now()-t).toFixed(2)+' ms'].join('\n')
+ }catch(e){el('digit').textContent='—';el('info').textContent=e.message}
+ finally{btn.forEach(b=>b.disabled=false)}
+}
+el('go').onclick=()=>run(false);el('sample').onclick=()=>run(true);
+</script></html>
