@@ -1,5 +1,0 @@
-vhdl xil_defaultlib  \
-"../../../bd/SOC_ZCU/ip/SOC_ZCU_axi_smc_0/bd_0/ip/ip_1/sim/bd_729c_psr_aclk_0.vhd" \
-"../../../bd/SOC_ZCU/ip/SOC_ZCU_rst_ps8_0_99M_0/sim/SOC_ZCU_rst_ps8_0_99M_0.vhd" \
-
-nosort
