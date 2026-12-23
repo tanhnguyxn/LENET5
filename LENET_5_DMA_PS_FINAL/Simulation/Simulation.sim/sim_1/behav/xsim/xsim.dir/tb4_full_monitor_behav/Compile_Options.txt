@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "tb4_full_monitor_behav" "xil_defaultlib.tb4_full_monitor" "xil_defaultlib.glbl" -log "elaborate.log" 

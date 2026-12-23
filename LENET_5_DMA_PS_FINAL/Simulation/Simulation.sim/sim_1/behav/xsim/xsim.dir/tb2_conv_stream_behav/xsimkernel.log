@@ -1,0 +1,7 @@
+Running: xsim.dir/tb2_conv_stream_behav/xsimk.exe -simmode gui -wdb tb2_conv_stream_behav.wdb -simrunnum 0 -socket 60118
+Design successfully loaded
+Design Loading Memory Usage: 9976 KB (Peak: 9976 KB)
+Design Loading CPU Usage: 0 ms
+Simulation completed
+Simulation Memory Usage: 18792 KB (Peak: 18792 KB)
+Simulation CPU Usage: 343 ms

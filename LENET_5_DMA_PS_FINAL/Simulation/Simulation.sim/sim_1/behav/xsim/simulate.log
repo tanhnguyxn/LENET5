@@ -1,0 +1,52 @@
+Time resolution is 1 ps
+
+LOG chu ky | addr | phat | RAM | c.so | PE  | cong 1..5 | ghi psum   (quanh cua so dau tien)
+LOG    115 |  115 |  1  |  1  |  0  |  0  | 0 0 0 0 0 |  0
+LOG    116 |  116 |  1  |  1  |  0  |  0  | 0 0 0 0 0 |  0
+LOG    117 |  117 |  1  |  1  |  0  |  0  | 0 0 0 0 0 |  0
+LOG    118 |  118 |  1  |  1  |  1  |  0  | 0 0 0 0 0 |  0
+LOG    119 |  119 |  1  |  1  |  1  |  1  | 0 0 0 0 0 |  0
+LOG    120 |  120 |  1  |  1  |  1  |  1  | 1 0 0 0 0 |  0
+LOG    121 |  121 |  1  |  1  |  1  |  1  | 1 1 0 0 0 |  0
+LOG    122 |  122 |  1  |  1  |  1  |  1  | 1 1 1 0 0 |  0
+LOG    123 |  123 |  1  |  1  |  1  |  1  | 1 1 1 1 0 |  0
+LOG    124 |  124 |  1  |  1  |  1  |  1  | 1 1 1 1 1 |  0
+LOG    125 |  125 |  1  |  1  |  1  |  1  | 1 1 1 1 1 |  1
+LOG    126 |  126 |  1  |  1  |  1  |  1  | 1 1 1 1 1 |  1
+LOG    127 |  127 |  1  |  1  |  1  |  1  | 1 1 1 1 1 |  1
+LOG    128 |  128 |  1  |  1  |  1  |  1  | 1 1 1 1 1 |  1
+
+[KB1] Phat dia chi doc diem anh
+  1568 dia chi trong 2 luot quet, chu ky trong giua cac dia chi: 0, sai thu tu: 0
+  => PASS
+
+[KB2] Diem anh (4,4), chi so 116, di qua tung tang
+  tang 0: chu ky 0
+  tang 1: chu ky 1
+  tang 2: chu ky 2
+  tang 3: chu ky 3
+  tang 4: chu ky 4
+  tang 5: chu ky 5
+  tang 6: chu ky 6
+  tang 7: chu ky 7
+  tang 8: chu ky 8
+  tang 9: chu ky 9
+  moi tang dung 1 chu ky: 10/10 -> duong ong 10 tang
+  => PASS
+
+[KB3] Cac tang lam viec chong lap
+  so cua so ra: 1152 (mong doi 1152), ra lien tuc toi da: 24 (= 1 hang)
+  chu ky co du 10/10 tang cung ban: 812 (mong doi 812)
+  psum vua doc vua ghi cung dia chi: 0 lan
+  => PASS
+
+[KB4] Thoi gian mot luot quet
+  STREAM 784 + FLUSH 10 = 794 chu ky / luot (mong doi 784 + 10)
+  neu tung cua so di het 10 tang roi moi toi cua so sau: 5760 chu ky -> nhanh hon 7.25 lan
+  => PASS
+
+[KB5] So voi tich chap tinh bang vong lap: 2304 diem, sai 0
+  => PASS
+
+TB2 KET QUA: PASS (5/5 kich ban)
+$finish called at time : 41070 ns : File "C:/SOC/SOC_FINAL/LENET_5_DMA_PS_FINAL/testbench/tb2_conv_stream.v" Line 147

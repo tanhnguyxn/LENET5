@@ -1,7 +1,2 @@
-* text=auto
-*.sh text eol=lf
-*.bit binary
-*.dtbo binary
-*.pdf binary
-*.pt binary
-*.npz binary
+# Giu nguyen noi dung file, khong doi ky tu xuong dong
+* -text
